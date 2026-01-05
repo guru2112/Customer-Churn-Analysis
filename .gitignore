@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+.build/
+dist/
+build/
+.eggs/
+.tox/
+.nox/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.cache/
+
+# Environments
+.venv/
+venv/
+env/
+.env
+.env.*
+.python-version
+
+# Jupyter
+.ipynb_checkpoints/
+.jupyter/lab/workspaces/
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Data artifacts (keep raw dataset, ignore derived outputs)
+churn_predictions_output.csv
+telco_churn_for_dashboard.csv
+
+# Node (if any sub-tools are used)
+node_modules/
